@@ -1,0 +1,257 @@
+/* ===========================
+        Hero Section
+=========================== */
+
+.hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:flex-start;
+}
+
+/* ===========================
+        Background Video
+=========================== */
+
+.hero-video{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-2;
+}
+
+/* ===========================
+        Dark Overlay
+=========================== */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        to right,
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.30)
+    );
+
+    z-index:-1;
+}
+
+/* ===========================
+        Hero Content
+=========================== */
+
+.hero-content{
+
+    width:600px;
+
+    margin-left:80px;
+
+    color:white;
+
+    z-index:2;
+}
+
+.hero-content h1{
+
+    font-size:4.8rem;
+
+    font-weight:800;
+
+    margin-bottom:10px;
+
+    line-height:1.05;
+}
+
+.hero-content h2{
+
+    font-size:2rem;
+
+    color:#d6d6ff;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+}
+
+.hero-content p{
+
+    font-size:1.3rem;
+
+    line-height:1.8;
+
+    color:#f1f1f1;
+
+    margin-bottom:35px;
+}
+
+/* ===========================
+        Hero Button
+=========================== */
+
+.hero-btn{
+
+    padding:16px 38px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(
+        135deg,
+        #5d5fef,
+        #7d5fff
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+}
+
+.hero-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 30px rgba(93,95,239,.4);
+}
+
+/* ===========================
+        Feature Section
+=========================== */
+
+.feature-section{
+
+    background:#edf2fb;
+
+    padding:90px 80px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:35px;
+}
+
+/* ===========================
+        Feature Card
+=========================== */
+
+.feature-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+.feature-icon{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+}
+
+.feature-card h3{
+
+    color:#23395d;
+
+    font-size:1.6rem;
+
+    margin-bottom:15px;
+}
+
+.feature-card p{
+
+    color:#6b7280;
+
+    line-height:1.8;
+
+    font-size:1rem;
+}
+
+/* ===========================
+        Responsive
+=========================== */
+
+@media(max-width:900px){
+
+    .hero{
+
+        justify-content:center;
+    }
+
+    .hero-content{
+
+        margin:0;
+
+        width:90%;
+
+        text-align:center;
+    }
+
+    .hero-content h1{
+
+        font-size:3.4rem;
+    }
+
+    .hero-content h2{
+
+        font-size:1.6rem;
+    }
+
+    .hero-content p{
+
+        font-size:1.1rem;
+    }
+
+    .feature-section{
+
+        padding:60px 20px;
+
+        grid-template-columns:1fr;
+    }
+
+}

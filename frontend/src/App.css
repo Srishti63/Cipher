@@ -1,0 +1,282 @@
+/* ==========================================================
+                    THEME VARIABLES
+========================================================== */
+
+:root{
+
+  --bg:#f4f7fb;
+
+  --card:#ffffff;
+
+  --text:#222;
+
+  --heading:#2c3e50;
+
+  --secondary:#6b7280;
+
+  --input:#ffffff;
+
+  --input-border:#d6d6d6;
+
+  --subtask:#f8fafc;
+
+  --shadow:0 8px 20px rgba(0,0,0,.08);
+
+  --primary:#4f46e5;
+
+}
+
+.dark{
+
+  --bg:#0f172a;
+
+  --card:#1e293b;
+
+  --text:#f8fafc;
+
+  --heading:#ffffff;
+
+  --secondary:#cbd5e1;
+
+  --input:#334155;
+
+  --input-border:#475569;
+
+  --subtask:#334155;
+
+  --shadow:0 15px 35px rgba(0,0,0,.45);
+
+  --primary:#6366f1;
+
+}
+
+/* ==========================================================
+                    GLOBAL
+========================================================== */
+
+*{
+
+  margin:0;
+
+  padding:0;
+
+  box-sizing:border-box;
+
+}
+
+html{
+
+  scroll-behavior:smooth;
+
+}
+
+body{
+
+  background:var(--bg);
+
+  color:var(--text);
+
+  font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+
+  transition:
+      background .35s,
+      color .35s;
+
+}
+
+/* ==========================================================
+                    TYPOGRAPHY
+========================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+  color:var(--heading);
+
+}
+
+p{
+
+  color:var(--secondary);
+
+  line-height:1.7;
+
+}
+
+/* ==========================================================
+                    INPUTS
+========================================================== */
+
+input,
+textarea,
+select{
+
+  font-family:inherit;
+
+  background:var(--input);
+
+  color:var(--text);
+
+  border:1px solid var(--input-border);
+
+  outline:none;
+
+  transition:.3s;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+  border-color:var(--primary);
+
+}
+
+/* ==========================================================
+                    BUTTONS
+========================================================== */
+
+button{
+
+  border:none;
+
+  cursor:pointer;
+
+  font-family:inherit;
+
+  transition:.25s;
+
+}
+
+button:hover{
+
+  transform:translateY(-2px);
+
+}
+
+/* ==========================================================
+                    SHARED BUTTONS
+========================================================== */
+
+.delete-btn{
+
+  background:#ef4444;
+
+  color:white;
+
+  border-radius:8px;
+
+}
+
+.delete-btn:hover{
+
+  background:#dc2626;
+
+}
+
+.complete-btn{
+
+  background:#22c55e;
+
+  color:white;
+
+}
+
+.complete-btn:hover{
+
+  background:#16a34a;
+
+}
+
+.add-btn{
+
+  background:var(--primary);
+
+  color:white;
+
+}
+
+.add-btn:hover{
+
+  filter:brightness(1.08);
+
+}
+
+/* ==========================================================
+                    UTILITIES
+========================================================== */
+
+.completed{
+
+  text-decoration:line-through;
+
+  opacity:.45;
+
+  color:var(--secondary);
+
+}
+
+.hidden{
+
+  display:none;
+
+}
+
+.center{
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+}
+
+/* ==========================================================
+                    SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+  width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+  background:var(--bg);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:var(--primary);
+
+  border-radius:100px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+  background:#4338ca;
+
+}
+
+/* ==========================================================
+                    TRANSITIONS
+========================================================== */
+
+*{
+
+  transition:
+    background-color .3s,
+    color .3s,
+    border-color .3s,
+    box-shadow .3s;
+
+}

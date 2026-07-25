@@ -1,0 +1,252 @@
+/* ==========================================================================
+   Pomodoro Timer Page - Full-Width Modern Dark Theme
+   ========================================================================== */
+
+/* Outer Page Wrapper */
+.timer-page {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #0b0f19;
+  color: #f8fafc;
+  padding: 6rem 1.5rem 3rem 1.5rem; /* Prevents navbar overlap */
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Card Container */
+.timer-card {
+  width: 100%;
+  max-width: 600px;
+  background: #161e2e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.5);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Header Title */
+.timer-title {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, #ffffff 0%, #a5b4fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Form Container */
+.timer-form {
+  margin-bottom: 2rem;
+}
+
+/* Dual Input Row */
+.timer-inputs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.input-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.timer-inputs input[type="number"] {
+  width: 100px;
+  height: 60px;
+  background-color: #0b0f19;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  outline: none;
+  transition: all 0.2s ease;
+  -moz-appearance: textfield;
+}
+
+.timer-inputs input[type="number"]::-webkit-outer-spin-button,
+.timer-inputs input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.timer-inputs input[type="number"]:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+.time-separator {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #64748b;
+  margin-top: 1.25rem;
+}
+
+/* Primary Action Button */
+.set-btn {
+  width: 100%;
+  padding: 0.875rem;
+  background: linear-gradient(135deg, #6366f1 0%, #4338ca 100%);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+.set-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+  transform: translateY(-1px);
+}
+
+.set-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Active Timer Section */
+.timer-display {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.timer-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+/* Digital Clock Display */
+.clock-wrapper {
+  background-color: #0b0f19;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 1.5rem 1rem;
+  margin-bottom: 2rem;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.digital-clock {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 4rem;
+  font-weight: 800;
+  margin: 0;
+  color: #818cf8;
+  text-shadow: 0 0 20px rgba(129, 140, 248, 0.35);
+  letter-spacing: 0.05em;
+}
+
+/* Controls Button Grid */
+.timer-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.timer-buttons button {
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.04);
+  color: #f8fafc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.timer-buttons .start-btn {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border-color: rgba(74, 222, 128, 0.3);
+}
+
+.timer-buttons .start-btn:hover {
+  background-color: rgba(34, 197, 94, 0.25);
+  border-color: #4ade80;
+}
+
+.timer-buttons .pause-btn {
+  background-color: rgba(234, 179, 8, 0.15);
+  color: #facc15;
+  border-color: rgba(250, 204, 21, 0.3);
+}
+
+.timer-buttons .pause-btn:hover {
+  background-color: rgba(234, 179, 8, 0.25);
+  border-color: #facc15;
+}
+
+.timer-buttons .reset-btn:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.timer-buttons .delete-btn {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.timer-buttons .delete-btn:hover {
+  background-color: rgba(239, 68, 68, 0.25);
+  border-color: #f87171;
+}
+
+/* Finished State Animation */
+.finished-banner {
+  margin-top: 1.5rem;
+  background-color: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  border-radius: 12px;
+  padding: 0.75rem;
+  animation: pulse 1.5 infinite ease-in-out;
+}
+
+.finished {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #4ade80;
+  margin: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.02); }
+}
+
+@media (max-width: 480px) {
+  .timer-buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .digital-clock {
+    font-size: 3rem;
+  }
+}

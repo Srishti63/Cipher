@@ -1,0 +1,111 @@
+.date-picker{
+
+    margin:18px 0;
+
+    width:100%;
+
+}
+
+.date-toggle-btn{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(135deg,#5d5fef,#7c83ff);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.date-toggle-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(93,95,239,.35);
+
+}
+
+.date-popup{
+
+    margin-top:15px;
+
+    background:var(--card);
+
+    border-radius:16px;
+
+    padding:16px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.quick-date-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:12px;
+
+}
+
+.quick-date-btn{
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.quick-date-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+    transform:translateY(-2px);
+
+}
+
+.custom-date-input{
+
+    margin-top:15px;
+
+    width:100%;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid var(--input-border);
+
+    background:var(--input);
+
+    color:var(--text);
+
+}
