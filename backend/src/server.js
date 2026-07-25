@@ -22,10 +22,22 @@ const app = express()
 app.use(express.json());
 app.use(express.urlencoded({extended : true}));
 app.use(cookieParser())
+// app.use(cors({
+//     origin: "http://localhost:5173",
+//     credentials: true,
+// }));
+
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: true,
     credentials: true,
 }));
+
+//health
+app.get("/", (req, res) => {
+    res.json({
+        message: "Cipher Backend Running 🚀",
+    });
+});
 
 //routes
 app.use("/auth",authRoutes)
@@ -40,3 +52,5 @@ const server = app.listen(PORT, ()=>{
     console.log(`Server running on port  : ${PORT}`);
 
 })
+
+
