@@ -28,7 +28,10 @@ app.use(cookieParser())
 // }));
 
 app.use(cors({
-    origin: true,
+    origin: [
+        "http://localhost:5173",
+        "https://YOUR-VERCEL-PROJECT.vercel.app"
+    ],
     credentials: true,
 }));
 

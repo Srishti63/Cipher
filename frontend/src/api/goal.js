@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:8081";
+const BASE_URL = import.meta.env.VITE_API_URL;
 
 export async function getGoals() {
   const response = await fetch(`${BASE_URL}/goalboard`, {
