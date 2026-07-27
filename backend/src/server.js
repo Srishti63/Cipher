@@ -31,6 +31,7 @@ app.use(cors({
     origin: [
         "http://localhost:5173",
         "https://cipher-six-pearl.vercel.app",
+        "https://cipher-zerora.vercel.app/"
     ],
     credentials: true,
 }));
